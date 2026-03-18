@@ -1,0 +1,272 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Reportes.Mre.Pdfs</name>
+    </assembly>
+    <members>
+        <member name="T:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser">
+            <summary>
+            Parsea la sintaxis de plantillas Aspose y la convierte a Scriban.
+            Maneja la promoción de loops a nivel de fila de tabla.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser.CleanHtmlInsideMarkers(System.String)" -->
+        <member name="M:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser.CleanHtmlInsideScribanExpressions(System.String)">
+            <summary>
+            Limpia tags HTML dentro de {{ ... }} de Scriban.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser.ConvertToScriban(System.String)">
+            <summary>
+            Pipeline completo: Aspose HTML → Scriban HTML con loops promovidos a nivel fila.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser.PromoteRowLevelLoops(System.String)" -->
+        <member name="M:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser.ApplyCellMerge(System.String)">
+            <summary>
+            Post-procesa el HTML renderizado para limpiar cellMerge y restartNum.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser.FindContainingElement(System.String,System.Int32,System.String)">
+            <summary>
+            Encuentra el elemento HTML que contiene la posición dada.
+            Retorna (Start, End) donde Start es inicio de la tag de apertura
+            y End es el final de la tag de cierre (incluyendo la tag).
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.AsposeTemplateSyntaxParser.FindMatchingEnd(System.String,System.Int32)">
+            <summary>
+            Encuentra el {{ end }} correspondiente a un {{ for }}, manejando anidamiento.
+            </summary>
+        </member>
+        <member name="T:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter">
+            <summary>
+            Convierte un documento DOCX (OpenXML) a HTML preservando estructura de tablas,
+            estilos básicos y marcadores de plantilla Aspose.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.ConvertToHtml(System.String)">
+            <summary>
+            Lee un archivo DOCX y genera HTML del body + header HTML separado.
+            El header se genera como HTML standalone para usarse como header repetible en cada página.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.ConvertHeaderFooterParts``1(System.Collections.Generic.IEnumerable{``0})">
+            <summary>
+            Convierte los HeaderParts o FooterParts de un documento a HTML.
+            Extrae texto, tablas e imágenes (como base64 inline).
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.ExtractDrawingFromRun(DocumentFormat.OpenXml.Wordprocessing.Run)" -->
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.ExtractRunData(DocumentFormat.OpenXml.Wordprocessing.Run)">
+            <summary>
+            Extrae texto plano y propiedades de formato de un Run.
+            Retorna texto SIN encoding HTML y SIN formato aplicado.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.FindMarkerRegions(System.String)" -->
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.ApplyRunFormatting(System.String,DocumentFormat.OpenXml.Wordprocessing.RunProperties)">
+            <summary>
+            Aplica formato HTML (bold, italic, etc.) a un fragmento de texto.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.MergeConsecutiveRuns(System.Collections.Generic.List{System.ValueTuple{System.String,DocumentFormat.OpenXml.Wordprocessing.RunProperties}},System.Collections.Generic.Dictionary{System.Int32,System.String})">
+            <summary>
+            Fusiona runs consecutivos que tienen formato equivalente (mismo bold, italic, etc.)
+            para evitar fragmentación HTML que causa solapamiento en wkhtmltopdf.
+            Dos runs son "equivalentes" si generarían los mismos tags HTML.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.AreRunPropsEquivalent(DocumentFormat.OpenXml.Wordprocessing.RunProperties,DocumentFormat.OpenXml.Wordprocessing.RunProperties)">
+            <summary>
+            Compara si dos RunProperties generarían HTML equivalente.
+            Ignora diferencias menores en font-size (8-10pt range → same base).
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.MergeConsecutiveTags(System.String)">
+            <summary>
+            Fusiona tags HTML consecutivos iguales para evitar que wkhtmltopdf
+            colapse los espacios entre ellos. Por ejemplo:
+              <strong>MANUAL </strong><strong>DE </strong><strong>PUESTOS</strong>
+            se convierte en:
+              <strong>MANUAL DE PUESTOS</strong>
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.DocxToHtmlConverter.ApplyVerticalMerge(System.String)">
+            <summary>
+            Post-procesa el HTML para aplicar rowspan en celdas con data-vmerge.
+            </summary>
+        </member>
+        <member name="T:Reportes.Mre.Pdfs.Core.PdfGenerator">
+            <summary>
+            Genera PDF a partir de HTML usando DinkToPdf (wrapper de wkhtmltopdf).
+            Usa un SynchronizedConverter singleton para thread-safety.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.PdfGenerator.GeneratePdf(System.String,System.String,System.String)">
+            <summary>
+            Convierte HTML a PDF y guarda en la ruta especificada.
+            </summary>
+            <param name="html">HTML completo (con estilos inline)</param>
+            <param name="outputPath">Ruta de salida del PDF</param>
+            <param name="headerHtml">HTML standalone para el header repetible en cada página (opcional)</param>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.PdfGenerator.GeneratePdfBytes(System.String)">
+            <summary>
+            Convierte HTML a PDF y retorna los bytes en memoria.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.PdfGenerator.LoadNativeLibrary">
+            <summary>
+            Intenta cargar la librería nativa de wkhtmltopdf desde múltiples ubicaciones.
+            </summary>
+        </member>
+        <member name="T:Reportes.Mre.Pdfs.Core.TemplateProcessor">
+            <summary>
+            Procesa una plantilla HTML con sintaxis Scriban usando un dataSource dinámico.
+            Transforma el objeto dataSource en un ScriptObject accesible desde la plantilla.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.TemplateProcessor.Process(System.String,System.Object,System.String)">
+            <summary>
+            Procesa la plantilla HTML (ya convertida a sintaxis Scriban) con los datos proporcionados.
+            </summary>
+            <param name="scribanHtmlTemplate">HTML con marcadores Scriban {{ ... }}</param>
+            <param name="dataSource">Objeto con datos para rellenar la plantilla</param>
+            <param name="dataSourceName">Nombre del datasource en la plantilla (ej: "data")</param>
+            <returns>HTML con datos resueltos</returns>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.TemplateProcessor.ConvertToScriptObject(System.Object)">
+            <summary>
+            Convierte un objeto .NET a un ScriptObject de Scriban,
+            preservando nombres de propiedades originales (PascalCase).
+            </summary>
+        </member>
+        <member name="T:Reportes.Mre.Pdfs.Core.ZipTemplateLoader">
+            <summary>
+            Carga plantillas HTML desde un archivo ZIP.
+            El ZIP debe contener exactamente 3 archivos:
+              - plantilla-body.html   → cuerpo del documento con marcadores Aspose
+              - plantilla-header.html → header HTML standalone (repetido en cada página)
+              - plantilla-footer.html → footer HTML standalone (puede estar vacío)
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.ZipTemplateLoader.LoadFromZip(System.String)">
+            <summary>
+            Extrae los 3 archivos HTML del ZIP.
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.ZipTemplateLoader.EnsureCompleteHtml(System.String)">
+            <summary>
+            Prepara el body HTML como un documento HTML completo si no lo es.
+            El body del ZIP puede ser solo un fragmento (sin html/head/body tags).
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Core.ZipTemplateLoader.PrepareHeaderHtml(System.String)">
+            <summary>
+            Prepara el header HTML para usarse como header repetible de wkhtmltopdf.
+            Si el HTML viene de un template Puppeteer/Playwright (con .pagina wrapper),
+            se adapta eliminando paddings excesivos y ajustando para wkhtmltopdf.
+            </summary>
+        </member>
+        <member name="T:Reportes.Mre.Pdfs.Document">
+             <summary>
+             Representa un documento basado en una plantilla DOCX o ZIP (HTML).
+             Compatible con el contrato de Aspose.Words.Document.
+            
+             Uso con DOCX:
+               Document doc = new Document(@"Recursos\FORMATOFORMULARIO2024.docx");
+            
+             Uso con ZIP (plantilla HTML):
+               Document doc = new Document(@"Recursos\Plantilla.zip");
+            
+             Ambos soportan:
+               ReportingEngine engine = new ReportingEngine();
+               engine.BuildReport(doc, dataSource, "data");
+               doc.Save(@"C:\temp\output.pdf");
+             </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Document.#ctor(System.String)">
+            <summary>
+            Crea un Document a partir de un archivo DOCX o ZIP.
+              - .docx → se convierte a HTML via OpenXML, luego a PDF via DinkToPdf
+              - .zip  → contiene plantilla-body.html, plantilla-header.html, plantilla-footer.html
+            </summary>
+            <param name="filePath">Ruta al archivo DOCX o ZIP de plantilla.</param>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Document.LoadFromDocx(System.String)">
+            <summary>
+            Pipeline DOCX: OpenXML → HTML → Scriban template
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Document.LoadFromZip(System.String)">
+            <summary>
+            Pipeline ZIP: Extraer 3 HTMLs → convertir marcadores Aspose en body → Scriban template
+            </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.Document.Save(System.String)">
+            <summary>
+            Guarda el documento procesado como PDF.
+            Si la ruta tiene extensión .docx, se reemplaza por .pdf.
+            </summary>
+        </member>
+        <member name="T:Reportes.Mre.Pdfs.Models.ConversionContext">
+            <summary>
+            Contexto que mantiene el estado a lo largo del pipeline de conversión:
+            DOCX → HTML Template → HTML con datos → PDF
+            </summary>
+        </member>
+        <member name="P:Reportes.Mre.Pdfs.Models.ConversionContext.DocxPath">
+            <summary>
+            Ruta del archivo DOCX de origen.
+            </summary>
+        </member>
+        <member name="P:Reportes.Mre.Pdfs.Models.ConversionContext.RawHtmlFromDocx">
+            <summary>
+            HTML generado a partir del DOCX, con marcadores de plantilla Aspose preservados.
+            </summary>
+        </member>
+        <member name="P:Reportes.Mre.Pdfs.Models.ConversionContext.ScribanTemplate">
+            <summary>
+            HTML con marcadores convertidos de sintaxis Aspose a sintaxis Scriban.
+            </summary>
+        </member>
+        <member name="P:Reportes.Mre.Pdfs.Models.ConversionContext.RenderedHtml">
+            <summary>
+            HTML final con datos del dataSource ya resueltos.
+            </summary>
+        </member>
+        <member name="P:Reportes.Mre.Pdfs.Models.ConversionContext.HeaderHtml">
+            <summary>
+            HTML del encabezado del documento (header del DOCX), como HTML completo standalone.
+            Se usa como header repetible en cada página del PDF.
+            </summary>
+        </member>
+        <member name="P:Reportes.Mre.Pdfs.Models.ConversionContext.OutputPath">
+            <summary>
+            Ruta de salida del PDF generado.
+            </summary>
+        </member>
+        <member name="T:Reportes.Mre.Pdfs.ReportingEngine">
+             <summary>
+             Motor de reportes que procesa plantillas con datos.
+             Compatible con el contrato de Aspose.Words.Reporting.ReportingEngine.
+            
+             Uso:
+               ReportingEngine engine = new ReportingEngine();
+               engine.BuildReport(doc, dataSource, "data");
+             </summary>
+        </member>
+        <member name="M:Reportes.Mre.Pdfs.ReportingEngine.BuildReport(Reportes.Mre.Pdfs.Document,System.Object,System.String)">
+            <summary>
+            Procesa la plantilla del documento con los datos proporcionados.
+            Resuelve campos simples, foreach loops y cellMerge.
+            </summary>
+            <param name="doc">Documento con plantilla HTML/Scriban cargada.</param>
+            <param name="dataSource">Objeto con los datos para rellenar la plantilla.</param>
+            <param name="dataSourceName">Nombre del datasource en la plantilla (ej: "data").</param>
+            <exception cref="T:System.ArgumentNullException">Si doc o dataSource son null.</exception>
+            <exception cref="T:System.InvalidOperationException">Si hay error en el procesamiento.</exception>
+        </member>
+    </members>
+</doc>

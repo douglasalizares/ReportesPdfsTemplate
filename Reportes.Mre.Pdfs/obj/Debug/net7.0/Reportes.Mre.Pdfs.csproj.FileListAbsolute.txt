@@ -1,0 +1,12 @@
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\Reportes.Mre.Pdfs.csproj.AssemblyReference.cache
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\Reportes.Mre.Pdfs.GeneratedMSBuildEditorConfig.editorconfig
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\Reportes.Mre.Pdfs.AssemblyInfoInputs.cache
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\Reportes.Mre.Pdfs.AssemblyInfo.cs
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\Reportes.Mre.Pdfs.csproj.CoreCompileInputs.cache
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\bin\Debug\net7.0\Reportes.Mre.Pdfs.deps.json
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\bin\Debug\net7.0\Reportes.Mre.Pdfs.dll
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\bin\Debug\net7.0\Reportes.Mre.Pdfs.pdb
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\Reportes.Mre.Pdfs.dll
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\refint\Reportes.Mre.Pdfs.dll
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\Reportes.Mre.Pdfs.pdb
+E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\obj\Debug\net7.0\ref\Reportes.Mre.Pdfs.dll

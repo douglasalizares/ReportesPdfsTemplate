@@ -1,0 +1,780 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\aplicacion\\servicios\\personaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\aplicacion\\servicios\\personaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\wwwroot\\src\\descargarjs.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\wwwroot\\src\\descargarjs.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\pages\\finalizar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\pages\\finalizar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\aplicacion\\servicios\\codificadorservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\aplicacion\\servicios\\codificadorservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai.cliente.poai\\servicios\\base\\iserviciobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|solutionrelative:gm.poai.cliente.poai\\servicios\\base\\iserviciobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai.cliente.poai\\entidades\\dto\\competenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|solutionrelative:gm.poai.cliente.poai\\entidades\\dto\\competenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai.cliente.poai\\entidades\\dto\\codificadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|solutionrelative:gm.poai.cliente.poai\\entidades\\dto\\codificadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\components\\estadopoaicomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\components\\estadopoaicomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\entidades\\dtos\\personadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\entidades\\dtos\\personadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\components\\readonlypoaipersonacomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\components\\readonlypoaipersonacomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\pages\\revisarpoai.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\pages\\revisarpoai.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api\\controllers\\documentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|solutionrelative:gm.dga.poai.api\\controllers\\documentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dery Douglas\\AppData\\Local\\SourceServer\\6105b268779f8ea5c333135169d4cdbcfb6aa0b9e81b1f4d3e7c549056370733\\src\\libraries\\System.Private.CoreLib\\src\\System\\Threading\\ThreadPoolWorkQueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\entidades\\dtos\\forrmatopoaidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\entidades\\dtos\\forrmatopoaidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\dominio\\contratos\\servicios\\ipermisosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\dominio\\contratos\\servicios\\ipermisosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\entidades\\dtos\\competenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\entidades\\dtos\\competenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\entidades\\dtos\\cursosobligatoriosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\entidades\\dtos\\cursosobligatoriosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\dominio\\contratos\\servicios\\ipersonaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\dominio\\contratos\\servicios\\ipersonaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\entidades\\dtos\\poaipersonadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\entidades\\dtos\\poaipersonadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\models\\personapoai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\models\\personapoai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|solutionrelative:gm.dga.poai.api\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\dominio\\contratos\\repositorios\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\dominio\\contratos\\repositorios\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\dominio\\contratos\\servicios\\icodificadorservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\dominio\\contratos\\servicios\\icodificadorservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|solutionrelative:gm.dga.poai.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|solutionrelative:gm.dga.poai.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api\\controllers\\codificadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|solutionrelative:gm.dga.poai.api\\controllers\\codificadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\aplicacion\\servicios\\permisosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\aplicacion\\servicios\\permisosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\models\\poaicontexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\models\\poaicontexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\dominio\\filtros\\personafiltro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\dominio\\filtros\\personafiltro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai.cliente.poai\\entidades\\dto\\cursosobligatoriosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|solutionrelative:gm.poai.cliente.poai\\entidades\\dto\\cursosobligatoriosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\pages\\autentication\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\pages\\autentication\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\mapeos\\personaautomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\mapeos\\personaautomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai.cliente.poai\\politicas\\thepolicyrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|solutionrelative:gm.poai.cliente.poai\\politicas\\thepolicyrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai.cliente.poai\\entidades\\dto\\poaipersonadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|solutionrelative:gm.poai.cliente.poai\\entidades\\dto\\poaipersonadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\entidades\\dtos\\posgradodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\entidades\\dtos\\posgradodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\wwwroot\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\wwwroot\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai.cliente.poai\\entidades\\dto\\posgradodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A671318-EDF7-4ACD-A7DE-2932E7809CEA}|gm.poai.cliente.poai\\gm.poai.cliente.infraestructura.csproj|solutionrelative:gm.poai.cliente.poai\\entidades\\dto\\posgradodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.poai\\dtos\\gradoformaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA07EC6-CA7C-4813-A6E7-391B0C9FC90A}|gm.poai\\gm.poai.csproj|solutionrelative:gm.poai\\dtos\\gradoformaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dery Douglas\\AppData\\Local\\Temp\\.vsdbgsrc\\d0c982e0669e90cd9ac06b50cf56df85fd832c1997503dea695810f6fac4469a\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api.infraestructura\\documentacion.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9D80C110-01E0-4F2B-8E57-13977C4C321F}|gm.dga.poai.api.infraestructura\\gm.dga.poai.api.infraestructura.csproj|solutionrelative:gm.dga.poai.api.infraestructura\\documentacion.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|d:\\usuarios\\derydouglas\\documentos\\gitv2\\vgci\\dge\\vgci.poaiv2\\gm.dga.poai.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9D285AEF-A5C4-4D13-8349-089052E68B99}|gm.dga.poai.api\\gm.dga.poai.api.csproj|solutionrelative:gm.dga.poai.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1612,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.razor",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "gm.poai\\Pages\\Index.razor",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\Index.razor",
+              "RelativeToolTip": "gm.poai\\Pages\\Index.razor",
+              "ViewState": "AQIAANEGAAAAAAAAAAAAAPAGAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T16:10:34.166Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DescargarJS.js",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\wwwroot\\src\\DescargarJS.js",
+              "RelativeDocumentMoniker": "gm.poai\\wwwroot\\src\\DescargarJS.js",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\wwwroot\\src\\DescargarJS.js*",
+              "RelativeToolTip": "gm.poai\\wwwroot\\src\\DescargarJS.js*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-17T20:19:22.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonaService.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PersonaService.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PersonaService.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PersonaService.cs*",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PersonaService.cs*",
+              "ViewState": "AQIAAKQCAAAAAAAAAAArwLACAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T14:42:48.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PersonaDto.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PersonaDto.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PersonaDto.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PersonaDto.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PersonaDto.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:27:25.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CodificadorDTO.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\CodificadorDTO.cs",
+              "RelativeDocumentMoniker": "gm.poai.cliente.poai\\Entidades\\DTO\\CodificadorDTO.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\CodificadorDTO.cs",
+              "RelativeToolTip": "gm.poai.cliente.poai\\Entidades\\DTO\\CodificadorDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:47:50.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CompetenciaDto.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\CompetenciaDto.cs",
+              "RelativeDocumentMoniker": "gm.poai.cliente.poai\\Entidades\\DTO\\CompetenciaDto.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\CompetenciaDto.cs",
+              "RelativeToolTip": "gm.poai.cliente.poai\\Entidades\\DTO\\CompetenciaDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:14:41.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IServicioBase.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Servicios\\Base\\IServicioBase.cs",
+              "RelativeDocumentMoniker": "gm.poai.cliente.poai\\Servicios\\Base\\IServicioBase.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Servicios\\Base\\IServicioBase.cs",
+              "RelativeToolTip": "gm.poai.cliente.poai\\Servicios\\Base\\IServicioBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBQAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:57:42.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CodificadorServicio.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\CodificadorServicio.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\CodificadorServicio.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\CodificadorServicio.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\CodificadorServicio.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAowDcAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T15:32:09.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Finalizar.razor",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\Finalizar.razor",
+              "RelativeDocumentMoniker": "gm.poai\\Pages\\Finalizar.razor",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\Finalizar.razor",
+              "RelativeToolTip": "gm.poai\\Pages\\Finalizar.razor",
+              "ViewState": "AQIAACwAAAAAAAAAAAAiwEMAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T16:12:19.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReadOnlyPoaiPersonaComponent.razor",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Components\\ReadOnlyPoaiPersonaComponent.razor",
+              "RelativeDocumentMoniker": "gm.poai\\Components\\ReadOnlyPoaiPersonaComponent.razor",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Components\\ReadOnlyPoaiPersonaComponent.razor",
+              "RelativeToolTip": "gm.poai\\Components\\ReadOnlyPoaiPersonaComponent.razor",
+              "ViewState": "AQIAAH8CAAAAAAAAAAAAAI0CAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T16:38:15.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EstadoPoaiComponent.razor",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Components\\EstadoPoaiComponent.razor",
+              "RelativeDocumentMoniker": "gm.poai\\Components\\EstadoPoaiComponent.razor",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Components\\EstadoPoaiComponent.razor",
+              "RelativeToolTip": "gm.poai\\Components\\EstadoPoaiComponent.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T16:13:11.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DocumentosController.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Controllers\\DocumentosController.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api\\Controllers\\DocumentosController.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Controllers\\DocumentosController.cs",
+              "RelativeToolTip": "gm.dga.poai.api\\Controllers\\DocumentosController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:51:44.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RevisarPoai.razor",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\RevisarPoai.razor",
+              "RelativeDocumentMoniker": "gm.poai\\Pages\\RevisarPoai.razor",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\RevisarPoai.razor",
+              "RelativeToolTip": "gm.poai\\Pages\\RevisarPoai.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T16:11:57.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPersonaService.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPersonaService.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPersonaService.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPersonaService.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPersonaService.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:27:13.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CompetenciaDTO.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CompetenciaDTO.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CompetenciaDTO.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CompetenciaDTO.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CompetenciaDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAoAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:30:34.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CursosObligatoriosDTO.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CursosObligatoriosDTO.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CursosObligatoriosDTO.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CursosObligatoriosDTO.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\CursosObligatoriosDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:27:29.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ThreadPoolWorkQueue.cs",
+              "DocumentMoniker": "C:\\Users\\Dery Douglas\\AppData\\Local\\SourceServer\\6105b268779f8ea5c333135169d4cdbcfb6aa0b9e81b1f4d3e7c549056370733\\src\\libraries\\System.Private.CoreLib\\src\\System\\Threading\\ThreadPoolWorkQueue.cs",
+              "ToolTip": "C:\\Users\\Dery Douglas\\AppData\\Local\\SourceServer\\6105b268779f8ea5c333135169d4cdbcfb6aa0b9e81b1f4d3e7c549056370733\\src\\libraries\\System.Private.CoreLib\\src\\System\\Threading\\ThreadPoolWorkQueue.cs",
+              "ViewState": "AQIAAH8DAAAAAAAAAAAiwJYDAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:51:48.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ForrmatoPoaiDto.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\ForrmatoPoaiDto.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\ForrmatoPoaiDto.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\ForrmatoPoaiDto.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\ForrmatoPoaiDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAwwBMAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T22:57:18.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPermisosService.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPermisosService.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPermisosService.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPermisosService.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\IPermisosService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:27:11.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PoaiPersonaDTO.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PoaiPersonaDTO.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PoaiPersonaDTO.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PoaiPersonaDTO.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PoaiPersonaDTO.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T22:12:57.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PersonaPoai.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Models\\PersonaPoai.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Models\\PersonaPoai.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Models\\PersonaPoai.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Models\\PersonaPoai.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T22:12:50.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PersonasController.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Controllers\\PersonasController.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api\\Controllers\\PersonasController.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Controllers\\PersonasController.cs",
+              "RelativeToolTip": "gm.dga.poai.api\\Controllers\\PersonasController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFsAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:09:48.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Repositorios\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Repositorios\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Repositorios\\IUnitOfWork.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Repositorios\\IUnitOfWork.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:28:14.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ICodificadorServicio.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\ICodificadorServicio.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\ICodificadorServicio.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\ICodificadorServicio.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Dominio\\Contratos\\Servicios\\ICodificadorServicio.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAkwBIAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:28:10.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\appsettings.json",
+              "RelativeDocumentMoniker": "gm.dga.poai.api\\appsettings.json",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\appsettings.json",
+              "RelativeToolTip": "gm.dga.poai.api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T20:07:31.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Program.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api\\Program.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Program.cs",
+              "RelativeToolTip": "gm.dga.poai.api\\Program.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAmwCQAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:27:58.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CodificadorController.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Controllers\\CodificadorController.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api\\Controllers\\CodificadorController.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Controllers\\CodificadorController.cs",
+              "RelativeToolTip": "gm.dga.poai.api\\Controllers\\CodificadorController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T15:31:54.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PermisosService.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PermisosService.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PermisosService.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PermisosService.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Aplicacion\\Servicios\\PermisosService.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAIBJwBkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T22:14:08.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PoaiContexto.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Models\\PoaiContexto.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Models\\PoaiContexto.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Models\\PoaiContexto.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Models\\PoaiContexto.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAAwE4AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:27:32.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PersonaFiltro.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Filtros\\PersonaFiltro.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Dominio\\Filtros\\PersonaFiltro.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Dominio\\Filtros\\PersonaFiltro.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Dominio\\Filtros\\PersonaFiltro.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:28:56.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CursosObligatoriosDTO.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\CursosObligatoriosDTO.cs",
+              "RelativeDocumentMoniker": "gm.poai.cliente.poai\\Entidades\\DTO\\CursosObligatoriosDTO.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\CursosObligatoriosDTO.cs",
+              "RelativeToolTip": "gm.poai.cliente.poai\\Entidades\\DTO\\CursosObligatoriosDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T15:01:30.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "gm.poai\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Properties\\launchSettings.json",
+              "RelativeToolTip": "gm.poai\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T15:41:41.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login.razor",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\Autentication\\Login.razor",
+              "RelativeDocumentMoniker": "gm.poai\\Pages\\Autentication\\Login.razor",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\Pages\\Autentication\\Login.razor",
+              "RelativeToolTip": "gm.poai\\Pages\\Autentication\\Login.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAABoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T14:06:04.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PersonaAutoMapper.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Mapeos\\PersonaAutoMapper.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Mapeos\\PersonaAutoMapper.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Mapeos\\PersonaAutoMapper.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Mapeos\\PersonaAutoMapper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T20:27:17.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PosgradoDto.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PosgradoDto.cs",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PosgradoDto.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PosgradoDto.cs",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Entidades\\DTOs\\PosgradoDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:02:16.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ThePolicyRequirement.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Politicas\\ThePolicyRequirement.cs",
+              "RelativeDocumentMoniker": "gm.poai.cliente.poai\\Politicas\\ThePolicyRequirement.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Politicas\\ThePolicyRequirement.cs",
+              "RelativeToolTip": "gm.poai.cliente.poai\\Politicas\\ThePolicyRequirement.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAwwCIAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T19:08:20.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PoaiPersonaDTO.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\PoaiPersonaDTO.cs",
+              "RelativeDocumentMoniker": "gm.poai.cliente.poai\\Entidades\\DTO\\PoaiPersonaDTO.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\PoaiPersonaDTO.cs",
+              "RelativeToolTip": "gm.poai.cliente.poai\\Entidades\\DTO\\PoaiPersonaDTO.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAowCUAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T18:58:07.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\wwwroot\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "gm.poai\\wwwroot\\appsettings.Development.json",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\wwwroot\\appsettings.Development.json",
+              "RelativeToolTip": "gm.poai\\wwwroot\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T15:42:03.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Dockerfile",
+              "RelativeDocumentMoniker": "gm.dga.poai.api\\Dockerfile",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api\\Dockerfile",
+              "RelativeToolTip": "gm.dga.poai.api\\Dockerfile",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-15T14:28:24.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Documentacion.txt",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Documentacion.txt",
+              "RelativeDocumentMoniker": "gm.dga.poai.api.infraestructura\\Documentacion.txt",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.dga.poai.api.infraestructura\\Documentacion.txt",
+              "RelativeToolTip": "gm.dga.poai.api.infraestructura\\Documentacion.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-15T14:27:00.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dery Douglas\\AppData\\Local\\Temp\\.vsdbgsrc\\d0c982e0669e90cd9ac06b50cf56df85fd832c1997503dea695810f6fac4469a\\Program.cs",
+              "ToolTip": "C:\\Users\\Dery Douglas\\AppData\\Local\\Temp\\.vsdbgsrc\\d0c982e0669e90cd9ac06b50cf56df85fd832c1997503dea695810f6fac4469a\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T22:55:12.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PosgradoDto.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\PosgradoDto.cs",
+              "RelativeDocumentMoniker": "gm.poai.cliente.poai\\Entidades\\DTO\\PosgradoDto.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai.cliente.poai\\Entidades\\DTO\\PosgradoDto.cs",
+              "RelativeToolTip": "gm.poai.cliente.poai\\Entidades\\DTO\\PosgradoDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:19:23.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GradoFormacionDto.cs",
+              "DocumentMoniker": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\DTOs\\GradoFormacionDto.cs",
+              "RelativeDocumentMoniker": "gm.poai\\DTOs\\GradoFormacionDto.cs",
+              "ToolTip": "D:\\Usuarios\\derydouglas\\Documentos\\GitV2\\VGCI\\dge\\vgci.poaiV2\\gm.poai\\DTOs\\GradoFormacionDto.cs",
+              "RelativeToolTip": "gm.poai\\DTOs\\GradoFormacionDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:16:11.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1273,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

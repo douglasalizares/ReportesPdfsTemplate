@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Reportes.Mre.Pdfs</id>
+    <version>1.0.0</version>
+    <authors>Douglas Alizares</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/douglasalizares/ReportesPdfsTemplate</projectUrl>
+    <description>Libreria .NET para generacion de reportes PDF a partir de plantillas DOCX (OpenXML) o HTML (ZIP). Reemplaza Aspose.Words de forma transparente usando DocumentFormat.OpenXml, Scriban y DinkToPdf. Soporta campos simples, foreach loops, expansion de filas en tablas, imagenes base64, headers repetibles en cada pagina y cellMerge.</description>
+    <releaseNotes>v1.0.0 - Release inicial
+- Soporte de plantillas DOCX (OpenXML) y ZIP (HTML)
+- Sintaxis Aspose compatible: campos simples, foreach, cellMerge
+- Motor de templates Scriban
+- Generacion PDF via DinkToPdf (wkhtmltopdf)
+- Extraccion automatica de headers/footers/imagenes del DOCX
+- Headers repetibles en cada pagina del PDF</releaseNotes>
+    <copyright>Copyright (c) 2026 Douglas Alizares</copyright>
+    <tags>pdf docx openxml report template scriban dinktopdf wkhtmltopdf aspose-replacement html-to-pdf</tags>
+    <repository type="git" url="https://github.com/douglasalizares/ReportesPdfsTemplate" commit="278842fc9d546b17478af78953ae3f1d7d5dbfab" />
+    <dependencies>
+      <group targetFramework="net7.0">
+        <dependency id="DocumentFormat.OpenXml" version="3.0.1" exclude="Build,Analyzers" />
+        <dependency id="Haukcode.DinkToPdf" version="1.1.0" exclude="Build,Analyzers" />
+        <dependency id="Scriban" version="5.9.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\bin\Release\net7.0\Reportes.Mre.Pdfs.dll" target="lib\net7.0\Reportes.Mre.Pdfs.dll" />
+    <file src="E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\bin\Release\net7.0\Reportes.Mre.Pdfs.xml" target="lib\net7.0\Reportes.Mre.Pdfs.xml" />
+    <file src="E:\Usuarios\dery.douglas\Descargas\vgci.poaiV2\Reportes.Mre.Pdfs\README.md" target="\README.md" />
+  </files>
+</package>
