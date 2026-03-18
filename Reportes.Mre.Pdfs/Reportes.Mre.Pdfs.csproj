@@ -1,0 +1,67 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Reportes.Mre.Pdfs</RootNamespace>
+    <AssemblyName>Reportes.Mre.Pdfs</AssemblyName>
+
+    <!-- NuGet Package Metadata -->
+    <PackageId>Reportes.Mre.Pdfs</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Douglas Alizares</Authors>
+    <Company>MRE Bolivia</Company>
+    <Product>Reportes.Mre.Pdfs</Product>
+    <Description>Libreria .NET para generacion de reportes PDF a partir de plantillas DOCX (OpenXML) o HTML (ZIP). Reemplaza Aspose.Words de forma transparente usando DocumentFormat.OpenXml, Scriban y DinkToPdf. Soporta campos simples, foreach loops, expansion de filas en tablas, imagenes base64, headers repetibles en cada pagina y cellMerge.</Description>
+    <PackageTags>pdf;docx;openxml;report;template;scriban;dinktopdf;wkhtmltopdf;aspose-replacement;html-to-pdf</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/douglasalizares/ReportesPdfsTemplate</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/douglasalizares/ReportesPdfsTemplate</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>
+v1.0.0 - Release inicial
+- Soporte de plantillas DOCX (OpenXML) y ZIP (HTML)
+- Sintaxis Aspose compatible: campos simples, foreach, cellMerge
+- Motor de templates Scriban
+- Generacion PDF via DinkToPdf (wkhtmltopdf)
+- Extraccion automatica de headers/footers/imagenes del DOCX
+- Headers repetibles en cada pagina del PDF
+    </PackageReleaseNotes>
+    <Copyright>Copyright (c) 2026 Douglas Alizares</Copyright>
+
+    <!-- Generate XML documentation -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+
+    <!-- Symbol package for debugging -->
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.0.1" />
+    <PackageReference Include="Haukcode.DinkToPdf" Version="1.1.0" />
+    <PackageReference Include="Scriban" Version="5.9.0" />
+  </ItemGroup>
+
+  <!-- README for NuGet package -->
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <!-- Native libraries (copy to output) -->
+  <ItemGroup>
+    <None Update="Native\libwkhtmltox.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Native\libwkhtmltox.so">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Native\libwkhtmltox.dylib">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
