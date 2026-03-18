@@ -1,0 +1,59 @@
+# Reportes.Mre.Pdfs
+
+Libreria .NET 7.0 para generacion de reportes PDF a partir de plantillas DOCX o HTML (ZIP).
+Reemplaza Aspose.Words de forma transparente, sin licencias comerciales.
+
+## Que hace
+
+Recibe una plantilla (`.docx` o `.zip` con HTMLs) con marcadores de datos, los rellena con un objeto de datos y genera un PDF.
+
+```csharp
+Document doc = new Document(@"Recursos\Plantilla.docx");
+ReportingEngine engine = new ReportingEngine();
+engine.BuildReport(doc, dataSource, "data");
+doc.Save(@"salida.pdf");
+```
+
+## Requisitos
+
+- .NET 7.0 SDK o superior
+- La DLL nativa de wkhtmltopdf se incluye automaticamente via el paquete `Haukcode.DinkToPdf`
+
+## Como probarlo
+
+```bash
+# Clonar y posicionarse en la rama
+git checkout feature/pdfs
+
+# Compilar
+dotnet build Reportes.Mre.Pdfs.sln
+
+# Ejecutar la consola de prueba
+dotnet run --project Reportes.Mre.Pdfs.TestConsole
+```
+
+La consola ejecuta 2 pruebas automaticas:
+
+1. **Prueba DOCX** — Carga `FORMATOFORMULARIO2024.docx`, inyecta datos de ejemplo y genera `POAI_TEST_OUTPUT.pdf`
+2. **Prueba ZIP** — Carga `Plantilla.zip` (3 HTMLs), inyecta los mismos datos y genera `POAI_TEST_ZIP_OUTPUT.pdf`
+
+Los PDFs se generan en: `Escritorio\PruebaPoaiPdf\`
+
+## Estructura del proyecto
+
+```
+Reportes.Mre.Pdfs/              Libreria principal (Class Library)
+Reportes.Mre.Pdfs.TestConsole/  Proyecto consola de prueba
+```
+
+## Documentacion completa
+
+Ver [Reportes.Mre.Pdfs/README.md](Reportes.Mre.Pdfs/README.md) para:
+
+- API publica (`Document`, `ReportingEngine`)
+- Sintaxis de marcadores en plantillas DOCX
+- Formato de plantillas ZIP (HTML)
+- Tipos de datos soportados
+- Pipeline de procesamiento
+- Configuracion del PDF
+- Guia de migracion desde Aspose.Words
